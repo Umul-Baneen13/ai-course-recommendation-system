@@ -1,0 +1,10 @@
+model/
+AI_Course_Recommendation/model/
+roberta_results/
+roberta_finetuned/
+roberta_tokenizer/
+*.npy
+*.csv
+*.parquet
+.env
+.ipynb_checkpoints/
